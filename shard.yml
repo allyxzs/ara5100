@@ -1,0 +1,10 @@
+name: ara5100
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Platform Games Planner — Local platform games planner with goals, tasks, deadlines and on-device reminders (ARA 5100, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5100:
+    main: src/main.cr
